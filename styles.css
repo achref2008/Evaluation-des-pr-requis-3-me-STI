@@ -1,0 +1,45 @@
+header {
+    text-align: center;
+}
+
+header h1 {
+    color: red;
+    text-shadow: 3px 8px 4px black;
+    margin-bottom: 10px;
+}
+
+hr {
+    height: 2px;
+    background: darkred;
+}
+
+main img {
+    display: block;
+    margin: 20px auto;
+    width: 200px;
+}
+
+h2 {
+    font-style: italic;
+    font-weight: bold;
+}
+
+ul li {
+    padding: 5px;
+    color: blue;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    text-align: center;
+}
